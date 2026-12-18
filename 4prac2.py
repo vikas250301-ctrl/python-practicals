@@ -2,5 +2,7 @@ a=int(input("Enter the number:"))
 
 if(a>0):
     print("Number is positive")
-else:
+elif(a<0):
     print("Number is negative")
+else:
+    print("Number is zero")
